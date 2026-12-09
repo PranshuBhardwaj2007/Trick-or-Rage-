@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 1084038e808290a43bfa60234054417e
+AssetOrigin:
+  serializedVersion: 1
+  productId: 353134
+  packageName: "Diversion Connect \u2013 Version Control for Unity (Git & Perforce alternative)"
+  packageVersion: 0.1.14
+  assetPath: Assets/com.diversion.vcs/Editor/Api/Generated/CoreApi/Model/ObliterateJobCounts.cs
+  uploadId: 1039796

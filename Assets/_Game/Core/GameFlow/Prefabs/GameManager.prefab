@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6269941240635695279
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 435157905934200954}
+  - component: {fileID: 1825564647589069314}
+  - component: {fileID: 2855490562987369447}
+  - component: {fileID: 7485072109817001001}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &435157905934200954
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6269941240635695279}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1825564647589069314
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6269941240635695279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41dae1c28f66a477489a47e64c026e80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: TrickOrRage.Runtime::TrickOrRage.StageManager
+  playerPrefab: {fileID: 5605384187232594506, guid: 02e7f394e09b74f60a62bf56ffec4f13, type: 3}
+  cameraPrefab: {fileID: 5075361492833838987, guid: b90568287e75b4f148771335971401f0, type: 3}
+--- !u!114 &2855490562987369447
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6269941240635695279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e32c4bd382fc4443944405810a4aaf5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: TrickOrRage.Runtime::TrickOrRage.GameManager
+--- !u!114 &7485072109817001001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6269941240635695279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8dd81041672a4dfbb272ec2c555875ae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: TrickOrRage.Runtime::TrickOrRage.MenuMusic
+  menuTrack: {fileID: 8300000, guid: da4bdeef917c4bb8b583cefe9bb36d6f, type: 3}
+  volume: 0.075
+  stage1Track: {fileID: 8300000, guid: 890603ad02e545c5a45eb80334e94740, type: 3}
+  stage1Volume: 0.07
+  stage2Track: {fileID: 8300000, guid: 45ae15b48b274d72a48c4ea36b22fcb9, type: 3}
+  stage2Volume: 0.07
+  stage3Track: {fileID: 8300000, guid: f81c533e0d2c47e6884df28ded1b6de9, type: 3}
+  stage3Volume: 0.07

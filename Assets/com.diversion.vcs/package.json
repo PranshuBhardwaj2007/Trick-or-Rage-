@@ -1,0 +1,35 @@
+{
+  "name": "com.diversion.vcs",
+  "version": "0.1.14",
+  "displayName": "Diversion Connect",
+  "description": "The Unity connector for Diversion, a modern cloud-native VCS designed for game development with automatic synchronization and large file support.",
+  "unity": "6000.0",
+  "unityRelease": "0f1",
+  "documentationUrl": "https://docs.diversion.dev",
+  "changelogUrl": "https://docs.diversion.dev",
+  "licensesUrl": "https://unity.com/legal/as-terms",
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1",
+    "com.unity.test-framework": "1.1.33"
+  },
+  "keywords": [
+    "change",
+    "Code",
+    "control",
+    "history",
+    "lock",
+    "SCM",
+    "sync",
+    "Team Collaboration",
+    "track",
+    "vcs",
+    "version",
+    "version control"
+  ],
+  "author": {
+    "name": "Diversion",
+    "email": "support@diversion.dev",
+    "url": "https://www.diversion.dev"
+  },
+  "type": "tool"
+}

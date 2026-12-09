@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 9a255f9fee9957442be07194161d9ba8
+AssetOrigin:
+  serializedVersion: 1
+  productId: 353134
+  packageName: "Diversion Connect \u2013 Version Control for Unity (Git & Perforce alternative)"
+  packageVersion: 0.1.14
+  assetPath: Assets/com.diversion.vcs/Editor/Api/Generated/CoreApi/Model/BlobUploadRequiredError.cs
+  uploadId: 1039796

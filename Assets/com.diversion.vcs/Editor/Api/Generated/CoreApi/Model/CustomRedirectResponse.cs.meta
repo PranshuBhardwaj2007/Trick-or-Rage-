@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 8fd13f3bfc17efb42b80caa18105f19a
+AssetOrigin:
+  serializedVersion: 1
+  productId: 353134
+  packageName: "Diversion Connect \u2013 Version Control for Unity (Git & Perforce alternative)"
+  packageVersion: 0.1.14
+  assetPath: Assets/com.diversion.vcs/Editor/Api/Generated/CoreApi/Model/CustomRedirectResponse.cs
+  uploadId: 1039796

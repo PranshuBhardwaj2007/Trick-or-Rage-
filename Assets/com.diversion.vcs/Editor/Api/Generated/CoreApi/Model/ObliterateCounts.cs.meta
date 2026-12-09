@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 7372db329c0c22746b3702028a6ac0aa
+AssetOrigin:
+  serializedVersion: 1
+  productId: 353134
+  packageName: "Diversion Connect \u2013 Version Control for Unity (Git & Perforce alternative)"
+  packageVersion: 0.1.14
+  assetPath: Assets/com.diversion.vcs/Editor/Api/Generated/CoreApi/Model/ObliterateCounts.cs
+  uploadId: 1039796

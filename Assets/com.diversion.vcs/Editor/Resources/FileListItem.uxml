@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="file-list-item" class="file-list-item">
+        <ui:Toggle name="file-checkbox" class="file-checkbox" />
+        <ui:Label name="file-path" class="file-path" text="path/to/file.cs" />
+        <ui:Label name="file-status" class="file-status file-status--modified" text="Modified" />
+    </ui:VisualElement>
+</ui:UXML>

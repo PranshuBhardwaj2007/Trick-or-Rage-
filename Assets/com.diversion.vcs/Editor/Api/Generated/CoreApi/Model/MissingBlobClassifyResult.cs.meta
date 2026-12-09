@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 5cd6000c5f71db34d9746972336f770e
+AssetOrigin:
+  serializedVersion: 1
+  productId: 353134
+  packageName: "Diversion Connect \u2013 Version Control for Unity (Git & Perforce alternative)"
+  packageVersion: 0.1.14
+  assetPath: Assets/com.diversion.vcs/Editor/Api/Generated/CoreApi/Model/MissingBlobClassifyResult.cs
+  uploadId: 1039796

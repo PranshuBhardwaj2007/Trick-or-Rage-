@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: a1fb78dff11bf564f914b466ee54856c
+AssetOrigin:
+  serializedVersion: 1
+  productId: 353134
+  packageName: "Diversion Connect \u2013 Version Control for Unity (Git & Perforce alternative)"
+  packageVersion: 0.1.14
+  assetPath: Assets/com.diversion.vcs/Editor/Api/Generated/CoreApi/Model/TimelineEvent.cs
+  uploadId: 1039796

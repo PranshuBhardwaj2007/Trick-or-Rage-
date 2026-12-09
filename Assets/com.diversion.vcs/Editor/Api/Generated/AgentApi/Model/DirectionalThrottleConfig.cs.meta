@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 362635ec6b2ba8a4086f6d836fda4463
+AssetOrigin:
+  serializedVersion: 1
+  productId: 353134
+  packageName: "Diversion Connect \u2013 Version Control for Unity (Git & Perforce alternative)"
+  packageVersion: 0.1.14
+  assetPath: Assets/com.diversion.vcs/Editor/Api/Generated/AgentApi/Model/DirectionalThrottleConfig.cs
+  uploadId: 1039796

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 0ae5e276bf39a8f4dac14d0be628ae39
+AssetOrigin:
+  serializedVersion: 1
+  productId: 353134
+  packageName: "Diversion Connect \u2013 Version Control for Unity (Git & Perforce alternative)"
+  packageVersion: 0.1.14
+  assetPath: Assets/com.diversion.vcs/Editor/Api/Generated/AgentApi/Model/SlothbotMessageList.cs
+  uploadId: 1039796

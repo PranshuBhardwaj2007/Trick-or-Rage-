@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6bde8aca3d7654c478a722b3fa6272df
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 353134
+  packageName: "Diversion Connect \u2013 Version Control for Unity (Git & Perforce alternative)"
+  packageVersion: 0.1.14
+  assetPath: Assets/com.diversion.vcs/Editor/Diversion.Editor.asmdef
+  uploadId: 1039796

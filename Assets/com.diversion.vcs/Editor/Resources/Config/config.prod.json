@@ -1,0 +1,8 @@
+{
+  "coreApiUrl": "https://api.diversion.dev/v0",
+  "authUrl": "https://auth.diversion.dev/oauth2/token",
+  "clientId": "nmm65ta2r48pvj1lsjcmoeb7l",
+  "credentialsFolderName": "credentials",
+  "portFileName": ".port",
+  "binaryName": "dv"
+}

@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 870f121f6f76d4a2c98e553fd78ae3ad
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - jumpClip: {fileID: 8300000, guid: 0947806cec53a417c8b1d3499752a888, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

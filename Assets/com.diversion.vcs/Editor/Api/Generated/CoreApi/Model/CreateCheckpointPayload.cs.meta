@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 39a2fdd3aaca9ff48bd40fdbdd8bebed
+AssetOrigin:
+  serializedVersion: 1
+  productId: 353134
+  packageName: "Diversion Connect \u2013 Version Control for Unity (Git & Perforce alternative)"
+  packageVersion: 0.1.14
+  assetPath: Assets/com.diversion.vcs/Editor/Api/Generated/CoreApi/Model/CreateCheckpointPayload.cs
+  uploadId: 1039796

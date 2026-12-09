@@ -1,0 +1,573 @@
+/* Diversion Unity Plugin - UI Toolkit Styles */
+
+/* ============================================ */
+/* Root and Container Styles                    */
+/* ============================================ */
+
+.diversion-root {
+    flex-grow: 1;
+    padding: 0;
+    margin: 0;
+    background-color: var(--unity-colors-window-background);
+}
+
+.diversion-logo {
+    width: 240px;
+    height: 60px;
+    margin-left: -4px;
+    margin-right: 16px;
+    align-self: center;
+}
+
+/* ============================================ */
+/* Header Bar                                   */
+/* ============================================ */
+
+.header-bar {
+    flex-direction: row;
+    align-items: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right: 8px;
+    padding-left: 0;
+    margin-left: 0;
+    background-color: var(--unity-colors-toolbar-background);
+    border-bottom-width: 1px;
+    border-bottom-color: var(--unity-colors-toolbar-border);
+    min-height: 70px;
+}
+
+.status-info {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.branch-badge {
+    margin-bottom: 4px;
+}
+
+.status-label {
+    font-size: 11px;
+    color: var(--unity-colors-default-text-subdued);
+    margin-right: 4px;
+}
+
+.header-spacer {
+    flex-grow: 1;
+}
+
+.header-actions {
+    flex-direction: row;
+    align-items: center;
+    margin-right: 12px;
+}
+
+.header-actions .toolbar-button {
+    margin-right: 4px;
+}
+
+.user-info {
+    flex-direction: column;
+    align-items: center;
+}
+
+.user-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    margin-bottom: 4px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.user-name {
+    font-size: 11px;
+    color: var(--unity-colors-default-text);
+    max-width: 80px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    -unity-text-align: middle-center;
+}
+
+.diversion-container {
+    flex-grow: 1;
+    flex-direction: column;
+    padding: 8px;
+}
+
+/* ============================================ */
+/* Branch and Sync Indicators                   */
+/* ============================================ */
+
+.branch-badge {
+    flex-direction: row;
+    align-items: center;
+}
+
+.branch-icon {
+    width: 14px;
+    height: 14px;
+    margin-right: 4px;
+}
+
+/* Branch/sync colors - keep in sync with DiversionColors.cs */
+.branch-name {
+    font-size: 12px;
+    color: rgb(46, 125, 50);
+    -unity-font-style: bold;
+}
+
+.sync-indicator {
+    flex-direction: row;
+    align-items: center;
+}
+
+.sync-icon {
+    width: 16px;
+    height: 16px;
+    margin-right: 4px;
+}
+
+.sync-label {
+    font-size: 11px;
+    color: var(--unity-colors-default-text);
+}
+
+.sync-label--syncing {
+    color: rgb(255, 193, 7);
+}
+
+.sync-label--synced {
+    color: rgb(46, 125, 50);
+}
+
+.sync-label--error {
+    color: rgb(244, 67, 54);
+}
+
+.sync-label--paused {
+    color: rgb(158, 158, 158);
+}
+
+/* ============================================ */
+/* Tab Bar                                      */
+/* ============================================ */
+
+.tab-bar {
+    flex-direction: row;
+    background-color: var(--unity-colors-toolbar-background);
+    border-bottom-width: 1px;
+    border-bottom-color: var(--unity-colors-toolbar-border);
+}
+
+.tab-button {
+    padding: 8px 16px;
+    background-color: transparent;
+    border-width: 0;
+    border-bottom-width: 2px;
+    border-bottom-color: transparent;
+    color: var(--unity-colors-default-text);
+    -unity-font-style: normal;
+}
+
+.tab-button:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.tab-button--active {
+    border-bottom-color: rgb(33, 150, 243);
+    color: rgb(33, 150, 243);
+    -unity-font-style: bold;
+}
+
+/* ============================================ */
+/* Conflict Warning                             */
+/* ============================================ */
+
+.conflict-warning {
+    flex-direction: row;
+    align-items: center;
+    padding: 8px 12px;
+    background-color: rgba(244, 67, 54, 0.15);
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(244, 67, 54, 0.3);
+}
+
+.conflict-warning-text {
+    flex-grow: 1;
+    font-size: 12px;
+    color: rgb(244, 67, 54);
+}
+
+.conflict-button {
+    padding: 4px 12px;
+    background-color: rgb(244, 67, 54);
+    color: white;
+    border-radius: 4px;
+    border-width: 0;
+    font-size: 11px;
+}
+
+.conflict-button:hover {
+    background-color: rgb(211, 47, 47);
+}
+
+/* ============================================ */
+/* Changes View                                 */
+/* ============================================ */
+
+.changes-view {
+    flex-grow: 1;
+    flex-direction: column;
+}
+
+.changes-header {
+    flex-direction: row;
+    align-items: center;
+    padding: 8px;
+    border-bottom-width: 1px;
+    border-bottom-color: var(--unity-colors-toolbar-border);
+    flex-shrink: 0;
+}
+
+.select-all-toggle {
+    margin-right: 8px;
+}
+
+.changes-count {
+    font-size: 12px;
+    color: var(--unity-colors-default-text-subdued);
+    margin-left: 8px;
+}
+
+.changes-list {
+    flex-grow: 1;
+}
+
+.file-list-item {
+    flex-direction: row;
+    align-items: center;
+    padding: 4px 8px;
+    min-height: 24px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(255, 255, 255, 0.05);
+}
+
+.file-list-item:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.file-list-item--selected {
+    background-color: rgba(33, 150, 243, 0.15);
+}
+
+.file-checkbox {
+    margin-right: 8px;
+}
+
+.file-icon {
+    width: 16px;
+    height: 16px;
+    margin-right: 6px;
+}
+
+.file-path {
+    flex-grow: 1;
+    font-size: 12px;
+    color: var(--unity-colors-default-text);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.file-status {
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-left: 8px;
+}
+
+/* File status colors - keep in sync with DiversionColors.cs */
+.file-status--added {
+    background-color: rgb(27, 65, 164);
+    color: rgb(255, 255, 255);
+}
+
+.file-status--modified {
+    background-color: rgb(180, 100, 30);
+    color: rgb(255, 255, 255);
+}
+
+.file-status--deleted {
+    background-color: rgb(210, 77, 77);
+    color: rgb(255, 255, 255);
+}
+
+.file-status--moved {
+    background-color: rgb(77, 210, 114);
+    color: rgb(255, 255, 255);
+}
+
+.file-status--clash {
+    background-color: rgb(140, 78, 210);
+    color: rgb(255, 255, 255);
+}
+
+/* ============================================ */
+/* Commit Panel                                 */
+/* ============================================ */
+
+.commit-panel {
+    flex-shrink: 0;
+    padding: 12px;
+    border-top-width: 1px;
+    border-top-color: var(--unity-colors-toolbar-border);
+    background-color: var(--unity-colors-toolbar-background);
+}
+
+.commit-message-label {
+    font-size: 11px;
+    color: var(--unity-colors-default-text-subdued);
+    margin-bottom: 4px;
+}
+
+.commit-message-input {
+    min-height: 60px;
+    max-height: 120px;
+    margin-bottom: 8px;
+    white-space: normal;
+}
+
+.commit-message-input > .unity-text-field__input {
+    min-height: 60px;
+    padding: 4px 8px;
+    white-space: normal;
+    -unity-text-align: upper-left;
+}
+
+.commit-actions {
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.commit-button {
+    min-width: 100px;
+    padding: 6px 16px;
+    background-color: rgb(33, 150, 243);
+    color: white;
+    border-radius: 4px;
+    border-width: 0;
+    -unity-font-style: bold;
+}
+
+.commit-button:hover {
+    background-color: rgb(25, 118, 210);
+}
+
+.commit-button:disabled {
+    background-color: rgba(33, 150, 243, 0.3);
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.reset-button {
+    min-width: 80px;
+    padding: 6px 12px;
+    margin-right: 8px;
+    background-color: transparent;
+    border-width: 1px;
+    border-color: var(--unity-colors-toolbar-border);
+    border-radius: 4px;
+}
+
+.reset-button:hover {
+    background-color: rgba(244, 67, 54, 0.1);
+    border-color: rgb(244, 67, 54);
+}
+
+/* ============================================ */
+/* Connection States                            */
+/* ============================================ */
+
+.connection-view {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+}
+
+.connection-icon {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 16px;
+}
+
+.connection-title {
+    font-size: 18px;
+    -unity-font-style: bold;
+    color: var(--unity-colors-default-text);
+    margin-bottom: 8px;
+}
+
+.connection-message {
+    font-size: 12px;
+    color: var(--unity-colors-default-text-subdued);
+    margin-bottom: 24px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    max-width: 300px;
+}
+
+.connection-button {
+    min-width: 160px;
+    padding: 8px 24px;
+    background-color: rgb(33, 150, 243);
+    color: white;
+    border-radius: 4px;
+    border-width: 0;
+    margin-bottom: 8px;
+}
+
+.connection-button:hover {
+    background-color: rgb(25, 118, 210);
+}
+
+.connection-button--secondary {
+    background-color: transparent;
+    border-width: 1px;
+    border-color: var(--unity-colors-toolbar-border);
+    color: var(--unity-colors-default-text);
+}
+
+.connection-button--secondary:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.connection-button--square {
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.quickstart-link {
+    background-color: transparent;
+    border-width: 0;
+    color: rgba(140, 140, 140, 1);
+    font-size: 10px;
+    -unity-font-style: normal;
+    margin-top: 2px;
+    padding: 2px 4px;
+}
+
+.quickstart-link:hover {
+    color: rgba(180, 180, 180, 1);
+    background-color: transparent;
+}
+
+/* ============================================ */
+/* Loading and Progress                         */
+/* ============================================ */
+
+.loading-container {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+}
+
+.loading-spinner {
+    width: 32px;
+    height: 32px;
+    margin-bottom: 8px;
+}
+
+.loading-label {
+    font-size: 12px;
+    color: var(--unity-colors-default-text-subdued);
+}
+
+.progress-bar {
+    height: 4px;
+    background-color: rgba(33, 150, 243, 0.2);
+    border-radius: 2px;
+    margin: 4px 0;
+}
+
+.progress-bar__fill {
+    height: 100%;
+    background-color: rgb(33, 150, 243);
+    border-radius: 2px;
+}
+
+/* ============================================ */
+/* Empty State                                  */
+/* ============================================ */
+
+.empty-state {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+}
+
+.empty-state-icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 12px;
+    opacity: 0.5;
+}
+
+.empty-state-message {
+    font-size: 13px;
+    color: var(--unity-colors-default-text-subdued);
+    -unity-text-align: middle-center;
+}
+
+/* ============================================ */
+/* Toolbar Buttons                              */
+/* ============================================ */
+
+.toolbar-button {
+    min-width: 24px;
+    height: 24px;
+    padding: 4px 8px;
+    background-color: transparent;
+    border-width: 1px;
+    border-color: var(--unity-colors-toolbar-border);
+    border-radius: 4px;
+    font-size: 11px;
+}
+
+.toolbar-button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.toolbar-button-icon {
+    width: 16px;
+    height: 16px;
+}
+
+/* ============================================ */
+/* Scrollview Customization                     */
+/* ============================================ */
+
+.unity-scroll-view {
+    flex-grow: 1;
+}
+
+.unity-scroll-view__content-container {
+    flex-grow: 1;
+}
+
+/* ============================================ */
+/* Soft Lock Indicator                          */
+/* ============================================ */
+
+.clash-indicator {
+    width: 16px;
+    height: 16px;
+    margin-left: 4px;
+}
+
+.file-list-item--clash {
+    background-color: rgba(255, 193, 7, 0.08);
+}

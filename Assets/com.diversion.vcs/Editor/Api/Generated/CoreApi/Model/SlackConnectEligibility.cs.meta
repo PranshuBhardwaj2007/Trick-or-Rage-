@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: b7aa3677432d64d498d2b726b7ec3eee
+AssetOrigin:
+  serializedVersion: 1
+  productId: 353134
+  packageName: "Diversion Connect \u2013 Version Control for Unity (Git & Perforce alternative)"
+  packageVersion: 0.1.14
+  assetPath: Assets/com.diversion.vcs/Editor/Api/Generated/CoreApi/Model/SlackConnectEligibility.cs
+  uploadId: 1039796

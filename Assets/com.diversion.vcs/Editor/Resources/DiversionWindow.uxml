@@ -1,0 +1,121 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:VisualElement name="root" class="diversion-root">
+        <!-- Header Bar -->
+        <ui:VisualElement name="header-bar" class="header-bar">
+            <!-- Logo -->
+            <ui:Image name="diversion-logo" class="diversion-logo" />
+
+            <!-- Status Info -->
+            <ui:VisualElement name="status-info" class="status-info">
+                <ui:VisualElement name="branch-badge" class="branch-badge">
+                    <ui:Label text="Branch:" class="status-label" />
+                    <ui:Label name="branch-name" class="branch-name" text="main" />
+                </ui:VisualElement>
+                <ui:VisualElement name="sync-indicator" class="sync-indicator">
+                    <ui:Label text="Status:" class="status-label" />
+                    <ui:Label name="sync-label" class="sync-label sync-label--synced" text="Synced" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- Spacer -->
+            <ui:VisualElement class="header-spacer" />
+
+            <!-- Actions -->
+            <ui:VisualElement name="header-actions" class="header-actions">
+                <ui:Button name="refresh-button" class="toolbar-button" tooltip="Refresh">
+                    <ui:Label text="↻" />
+                </ui:Button>
+                <ui:Button name="settings-button" class="toolbar-button" tooltip="Settings">
+                    <ui:Label text="⚙" />
+                </ui:Button>
+            </ui:VisualElement>
+
+            <!-- User Info -->
+            <ui:VisualElement name="user-info" class="user-info">
+                <ui:Image name="user-avatar" class="user-avatar" />
+                <ui:Label name="user-name" class="user-name" text="" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Main Content Area -->
+        <ui:VisualElement name="content-container" class="diversion-container">
+            <!-- Diversion Not Installed View -->
+            <ui:VisualElement name="not-installed-view" class="connection-view" style="display: none;">
+                <ui:Label class="connection-title" text="Diversion Not Installed" />
+                <ui:Label class="connection-message" text="Diversion isn't installed on this machine. Connect your account to get started." />
+                <ui:Button name="connect-account-btn" class="connection-button connection-button--square" text="Connect to Diversion" />
+                <ui:Button name="quickstart-link-btn" class="quickstart-link" text="First time? Get started here" />
+            </ui:VisualElement>
+
+            <!-- Provider Not Selected View -->
+            <ui:VisualElement name="not-selected-view" class="connection-view" style="display: none;">
+                <ui:Label class="connection-title" text="Diversion Not Selected" />
+                <ui:Label class="connection-message" text="Diversion is not selected as the version control provider. Select it in Project Settings to enable version control for this project." />
+                <ui:Button name="select-provider-btn" class="connection-button" text="Open Version Control Settings" />
+            </ui:VisualElement>
+
+            <!-- Connection States (shown when not connected) -->
+            <ui:VisualElement name="not-connected-view" class="connection-view" style="display: none;">
+                <ui:Label class="connection-title" text="Diversion Not Running" />
+                <ui:Label class="connection-message" text="Diversion agent is not running. Please start Diversion to connect your project." />
+                <ui:Button name="open-diversion-btn" class="connection-button" text="Open Diversion" />
+                <ui:Button name="install-diversion-btn" class="connection-button connection-button--secondary" text="Install Diversion" />
+                <ui:Button name="retry-connection-btn" class="connection-button connection-button--secondary" text="Retry Connection" />
+            </ui:VisualElement>
+
+            <!-- Not a Workspace View -->
+            <ui:VisualElement name="not-workspace-view" class="connection-view" style="display: none;">
+                <ui:Label class="connection-title" text="Project Not Connected" />
+                <ui:Label class="connection-message" text="This Unity project is not connected to a Diversion workspace. Open Diversion Desktop to set up version control for this project." />
+                <ui:Button name="setup-workspace-btn" class="connection-button" text="Open Diversion Desktop" />
+            </ui:VisualElement>
+
+            <!-- Loading View -->
+            <ui:VisualElement name="loading-view" class="loading-container" style="display: none;">
+                <ui:Label class="loading-label" text="Connecting to Diversion..." />
+            </ui:VisualElement>
+
+            <!-- Main Connected View -->
+            <ui:VisualElement name="main-view" style="display: none; flex-grow: 1; flex-direction: column;">
+                <!-- Conflict Warning -->
+                <ui:VisualElement name="conflict-warning" class="conflict-warning" style="display: none;">
+                    <ui:Label class="conflict-warning-text" text="⚠ Conflicts detected. Resolve them in Diversion Desktop." />
+                    <ui:Button name="resolve-conflicts-btn" class="conflict-button" text="Open Desktop" />
+                </ui:VisualElement>
+
+                <!-- Changes Section -->
+                <ui:VisualElement name="changes-section" class="changes-view" style="flex-grow: 1; flex-shrink: 1;">
+                    <!-- Changes Header -->
+                    <ui:VisualElement name="changes-header" class="changes-header">
+                        <ui:Toggle name="select-all-toggle" class="select-all-toggle" />
+                        <ui:Label text="Select All" />
+                        <ui:Label name="changes-count" class="changes-count" text="(0 files)" />
+                        <ui:VisualElement style="flex-grow: 1;" />
+                        <ui:Button name="view-in-desktop-btn" class="toolbar-button" text="View in Desktop" tooltip="View diffs in Diversion Desktop" />
+                        <ui:Button name="reset-all-btn" class="reset-button" text="Reset All" />
+                    </ui:VisualElement>
+
+                    <!-- File List -->
+                    <ui:ScrollView name="changes-list" class="changes-list">
+                        <!-- File items will be added dynamically -->
+                    </ui:ScrollView>
+
+                    <!-- Empty State -->
+                    <ui:VisualElement name="empty-state" class="empty-state" style="display: none;">
+                        <ui:Label class="empty-state-message" text="No changes detected.&#10;Your workspace is up to date." />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Commit Panel -->
+                <ui:VisualElement name="commit-panel" class="commit-panel">
+                    <ui:Label class="commit-message-label" text="Commit Message" />
+                    <ui:TextField name="commit-message" class="commit-message-input" multiline="true" />
+                    <ui:VisualElement class="commit-actions">
+                        <ui:Button name="reset-selected-btn" class="reset-button" text="Reset Selected" />
+                        <ui:Button name="commit-btn" class="commit-button" text="Commit" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
