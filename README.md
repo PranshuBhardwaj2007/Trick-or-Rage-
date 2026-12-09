@@ -25,5 +25,5 @@ The game currently consists of 3 stages, each taking place in a different settin
 
 The game also features leaderboards for highest score, fastest clear time, and fewest deaths, so challenge yourself to earn a spot on the leaderboards!
 
-How to Start the Game
+How to Start the Game:
 You can start the game from Assets/_Game/Scenes/Boot.unity to ensure that your scores are recorded correctly.
