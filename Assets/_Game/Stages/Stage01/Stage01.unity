@@ -1000,7 +1000,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 763374137977775140, guid: 408438dd5cd014beca6a3ae92f6987b2, type: 3}
       propertyPath: m_Enabled
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1016695035814136748, guid: 408438dd5cd014beca6a3ae92f6987b2, type: 3}
       propertyPath: m_Name
@@ -1054,7 +1054,8 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 0.04
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 763374137977775140, guid: 408438dd5cd014beca6a3ae92f6987b2, type: 3}
     m_RemovedGameObjects:
     - {fileID: 6487081991960473335, guid: 408438dd5cd014beca6a3ae92f6987b2, type: 3}
     m_AddedGameObjects:
@@ -1164,6 +1165,7 @@ MonoBehaviour:
   slideSpeed: 0.1
   instantKill: 1
   contactDamage: 1
+  popUpMessage: {fileID: 0}
 --- !u!61 &155665272
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2561,6 +2563,7 @@ MonoBehaviour:
   slideSpeed: 0.1
   instantKill: 1
   contactDamage: 1
+  popUpMessage: {fileID: 0}
 --- !u!61 &553970762
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3485,6 +3488,7 @@ MonoBehaviour:
   slideSpeed: 0.1
   instantKill: 1
   contactDamage: 1
+  popUpMessage: {fileID: 0}
 --- !u!61 &890511301
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3677,6 +3681,7 @@ MonoBehaviour:
   slideSpeed: 0.1
   instantKill: 1
   contactDamage: 1
+  popUpMessage: {fileID: 0}
 --- !u!61 &943274791
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -10493,6 +10498,7 @@ MonoBehaviour:
   slideSpeed: 9
   instantKill: 1
   contactDamage: 1
+  popUpMessage: {fileID: 0}
 --- !u!61 &1489352599
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -11257,6 +11263,7 @@ MonoBehaviour:
   slideSpeed: 9
   instantKill: 1
   contactDamage: 1
+  popUpMessage: {fileID: 0}
 --- !u!61 &1709134219
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -12010,6 +12017,7 @@ MonoBehaviour:
   slideSpeed: 0.1
   instantKill: 1
   contactDamage: 1
+  popUpMessage: {fileID: 0}
 --- !u!61 &2040629244
 BoxCollider2D:
   m_ObjectHideFlags: 0
